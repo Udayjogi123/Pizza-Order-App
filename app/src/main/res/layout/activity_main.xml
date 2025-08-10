@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple_200"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/app_title"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/itemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/item_title_burger"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/appTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/basePrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/base_price_burger"
+            android:textSize="18sp"
+            android:textColor="@color/text_color_dark"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/itemTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/pattyHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/patty_header"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/basePrice"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/pattyRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/pattyHeader"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton
+                android:id="@+id/radioBeefPatty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/option_beef_patty"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:checked="true"
+                android:textColor="@color/text_color_dark"/>
+
+            <RadioButton
+                android:id="@+id/radioChickenPatty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/option_chicken_patty"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:textColor="@color/text_color_dark"/>
+
+            <RadioButton
+                android:id="@+id/radioVeggiePatty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/option_veggie_patty"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:textColor="@color/text_color_dark"/>
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/toppingsHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/toppings_header"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/pattyRadioGroup"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <GridLayout
+            android:id="@+id/toppingsGrid"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/toppingsHeader"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <CheckBox
+            android:id="@+id/checkLettuce"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_lettuce"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+
+        <CheckBox
+            android:id="@+id/checkTomato"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_tomato"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+
+        <CheckBox
+            android:id="@+id/checkOnion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_onion"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+
+        <CheckBox
+            android:id="@+id/checkPickles"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_pickles"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+
+        <CheckBox
+            android:id="@+id/checkCheese"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_cheese"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+
+        <CheckBox
+            android:id="@+id/checkBacon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/topping_bacon"
+            android:textSize="16sp"
+            android:buttonTint="@color/colorPrimary"
+            android:textColor="@color/text_color_dark"/>
+    </GridLayout>
+
+        <TextView
+            android:id="@+id/sauceHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/sauce_header"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/toppingsGrid"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <RadioGroup
+            android:id="@+id/sauceRadioGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/sauceHeader"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <RadioButton
+                android:id="@+id/radioKetchup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sauce_ketchup"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:checked="true"
+                android:textColor="@color/text_color_dark"/>
+
+            <RadioButton
+                android:id="@+id/radioMayo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sauce_mayo"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/text_color_dark"/>
+
+            <RadioButton
+                android:id="@+id/radioMustard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sauce_mustard"
+                android:textSize="16sp"
+                android:buttonTint="@color/colorPrimary"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/text_color_dark"/>
+        </RadioGroup>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/specialInstructionsInputLayout"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:hint="@string/special_instructions_hint"
+            app:boxStrokeColor="@color/colorPrimary"
+            app:hintTextColor="@color/colorPrimary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/sauceRadioGroup">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/specialInstructionsEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:gravity="top"
+                android:maxLines="4"
+                android:scrollbars="vertical" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:id="@+id/addToOrderButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/colorAccent"
+            android:text="@string/add_to_order_button_text"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:paddingVertical="12dp"
+            app:cornerRadius="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/specialInstructionsInputLayout" />
+
+        <TextView
+            android:id="@+id/orderSummaryTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/summary_background"
+            android:padding="16dp"
+            android:text="@string/initial_summary_text"
+            android:textColor="@color/text_color_dark"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/addToOrderButton" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Food Order System</string>
+    <string name="app_title">Food Order Hub</string>
+    <string name="item_title_burger">Build Your Custom Burger!</string>
+    <string name="base_price_burger">Base Price: ₹150.00</string>
+    <string name="patty_header">1. Select Your Patty:</string>
+    <string name="option_beef_patty">Beef Patty</string>
+    <string name="option_chicken_patty">Chicken Patty</string>
+    <string name="option_veggie_patty">Veggie Patty</string>
+    <string name="toppings_header">2. Choose Your Toppings:</string>
+    <string name="topping_lettuce">Lettuce (₹10)</string>
+    <string name="topping_tomato">Tomato (₹10)</string>
+    <string name="topping_onion">Onion (₹10)</string>
+    <string name="topping_pickles">Pickles (₹15)</string>
+    <string name="topping_cheese">Cheese (₹20)</string>
+    <string name="topping_bacon">Bacon (₹30)</string>
+    <string name="sauce_header">3. Pick Your Sauce:</string>
+    <string name="sauce_ketchup">Ketchup</string>
+    <string name="sauce_mayo">Mayonnaise</string>
+    <string name="sauce_mustard">Mustard</string>
+    <string name="special_instructions_hint">4. Special Instructions (e.g., "No salt", "Extra crispy")</string>
+    <string name="add_to_order_button_text">Add to Order</string>
+    <string name="initial_summary_text">Your order summary will appear here once you customize your burger.</string>
+</resources>
